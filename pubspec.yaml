@@ -1,0 +1,35 @@
+name: smart_task_manager
+description: Smart Task Manager App
+publish_to: "none"
+version: 1.0.1+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.1
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.4
+  google_fonts: ^6.1.0
+  intl: ^0.18.1
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.2
+  fl_chart: ^0.66.0
+  animations: ^2.0.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash0.jpg
+    - assets/images/splash01.jpg
+    - assets/images/splash1.png
+    - assets/images/splash2.png
